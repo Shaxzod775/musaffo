@@ -1,0 +1,246 @@
+{
+  "nav": {
+    "problem": "Problem & Solution",
+    "tech": "Technology (AI)",
+    "team": "Team",
+    "roadmap": "Roadmap",
+    "stage": "AI500: Stage 1",
+    "demo": "Demo"
+  },
+  "problem": {
+    "sectionNumber": "Section 1. Problem",
+    "title": "Invisible Killer:",
+    "titleHighlight": "PM2.5",
+    "sphere": "Sphere:",
+    "sphereValue": "Ecology & Healthcare.",
+    "description": "Uzbekistan residents suffer from air pollution but feel powerless against the scale of environmental catastrophe. There is no unified tool combining monitoring, health protection, and real financial actions to improve the situation.",
+    "threat": {
+      "title": "Real Threat",
+      "description": "Tashkent regularly ranks among the world's most polluted cities. This leads to increased respiratory diseases."
+    },
+    "inaction": {
+      "title": "Lack of Action",
+      "description": "People want to help but don't know how. Individual efforts seem like a drop in the ocean, and trust in non-transparent collections is low."
+    },
+    "aqiLabel": "Problem Relevance",
+    "aqiValue": "162 AQI",
+    "aqiStatus": "Unhealthy",
+    "aqiStatuses": {
+      "good": "Good",
+      "moderate": "Moderate",
+      "unhealthyForSensitive": "Unhealthy for Sensitive Groups",
+      "unhealthy": "Unhealthy",
+      "veryUnhealthy": "Very Unhealthy",
+      "hazardous": "Hazardous"
+    }
+  },
+  "solution": {
+    "sectionNumber": "Section 1. Solution",
+    "title": "Ecosystem",
+    "titleHighlight": "Musaffo",
+    "description": "A unified SuperApp that turns anxiety into action. We combine Fintech with Ecology for real impact.",
+    "fund": {
+      "title": "Transparent Eco-Fund",
+      "description": "Crowdfunding for real initiatives (tree planting, school filters). Integration with Agrobank for full transparency of every sum."
+    },
+    "marketplace": {
+      "title": "Protection Marketplace",
+      "description": "Purchase masks, respirators, and air purifiers in one click. A percentage of each purchase (Cashback for Nature) automatically goes to the Eco-Fund."
+    },
+    "monitoring": {
+      "title": "AI Monitoring",
+      "description": "Personalized health advice based on air quality data (IQAir) and analysis of user photo reports using Computer Vision."
+    },
+    "fundingSources": {
+      "title": "Funding Sources of",
+      "titleHighlight": "Transparent Eco-Fund",
+      "userDonations": {
+        "title": "Charitable Donations",
+        "description": "Users can directly support environmental initiatives through the app"
+      },
+      "businessContributions": {
+        "title": "Business Contributions",
+        "description": "Percentage from marketplace sales and donations from large companies"
+      },
+      "transparency": "Transparency through blockchain integration with Agrobank • Every sum is accounted for"
+    }
+  },
+  "team": {
+    "sectionNumber": "Section 2. Team",
+    "title": "Participants",
+    "titleHighlight": "Musaffo",
+    "skills": "Stack and skills:",
+    "registered": "✓ All participants are registered in AI500 Bot"
+  },
+  "whyUs": {
+    "sectionNumber": "Section 3. Why Us?",
+    "title": "Why our team will solve this problem?",
+    "description": "We combine strong technical expertise (Senior Devs) with deep understanding of the problem. We don't just write code — we live in Tashkent and breathe this air.",
+    "experience": {
+      "title": "Experience",
+      "description": "3+ years developing banking applications and Highload systems."
+    },
+    "speed": {
+      "title": "Speed",
+      "description": "Built working MVP and UI Kit in 3 days of hackathon."
+    },
+    "vision": {
+      "title": "Vision",
+      "description": "We understand how to scale the project across Uzbekistan through GovTech integrations."
+    },
+    "tags": {
+      "fintech": "Fintech Experience",
+      "eco": "Eco-activism",
+      "ai": "AI Native"
+    }
+  },
+  "footer": {
+    "hackathon": "Developed specifically for AI500 Hackathon",
+    "copyright": "Team Musaffo. \"Contribution to every breath.\""
+  },
+  "hero": {
+    "hackathon": "Agrobank & IT Community: AI500 Hackathon",
+    "title": "Musaffo",
+    "tagline": "Contribution to every breath.",
+    "description": "Comprehensive solution to the air pollution problem in Tashkent.",
+    "ctaButton": "Problem & Solution",
+    "categories": {
+      "ecology": "Ecology",
+      "health": "Healthcare"
+    }
+  },
+  "appDemo": {
+    "sectionTitle": "MVP Prototype",
+    "mainTitle": "Your Pocket Eco-Defender",
+    "description": "This is a live prototype. We created a simple and engaging interface so every resident can influence ecology.",
+    "dashboard": {
+      "title": "City Pulse (Dashboard)",
+      "description": "Real-time AQI and Eco-Fund transparency widget."
+    },
+    "marketplace": {
+      "title": "Contribution Marketplace",
+      "description": "Every purchase automatically sends % to ecological projects.",
+      "searchPlaceholder": "Search eco-products...",
+      "buyButton": "Buy",
+      "fundButton": "to Fund",
+      "ecoLabel": "ECO"
+    },
+    "community": {
+      "title": "Community Voice",
+      "description": "Vote for fund distribution and AI-powered pollution complaints.",
+      "reportButton": "Report Problem (AI)",
+      "allButton": "All",
+      "votesLabel": "votes",
+      "goalLabel": "Goal",
+      "voteButton": "Vote",
+      "activeInitiatives": "Active Initiatives"
+    },
+    "locationAndAqi": {
+      "city": "Tashkent, Chilanzar",
+      "level": "Unhealthy",
+      "warning": "Wear a mask today"
+    },
+    "fundBalance": {
+      "title": "Eco-Fund Balance",
+      "unit": "Bln UZS",
+      "goal": "Goal: 1000 Chinar Trees",
+      "contributeButton": "Make a Contribution"
+    },
+    "navigation": {
+      "home": "Home",
+      "market": "Market",
+      "community": "Community"
+    },
+    "categories": {
+      "planting": "Planting",
+      "health": "Health"
+    }
+  },
+  "roadmap": {
+    "sectionLabel": "Section 4. Roadmap",
+    "mainTitle": "Development Plan",
+    "currentStage": "Current Stage:",
+    "stages": {
+      "prototype": {
+        "title": "Prototype",
+        "description": "Development of architecture, design system, demo version, and video presentation."
+      },
+      "conceptAnalysis": {
+        "title": "Concept & Analysis",
+        "description": "Analysis of PM2.5 problem, market research, team formation."
+      },
+      "hackathonPrototype": {
+        "title": "Hackathon: Prototype",
+        "description": "Development of architecture, design system, demo version, and video presentation."
+      },
+      "dataIntegration": {
+        "title": "Data Integration",
+        "description": "API integration with Agrobank and IQAir, AI model implementation."
+      },
+      "pilotLaunch": {
+        "title": "Pilot Launch",
+        "description": "Launch in Tashkent, onboarding of first 1000 users."
+      }
+    }
+  },
+  "technicalImplementation": {
+    "sectionLabel": "Section 5. Implementation",
+    "mainTitle": "How We Implement the Solution",
+    "stackAndArchitecture": {
+      "title": "Stack & Architecture",
+      "frontend": {
+        "title": "Frontend (Client)",
+        "description": "React + Tailwind CSS (PWA). Responsive interface for quick access from any device."
+      },
+      "backend": {
+        "title": "Backend (API)",
+        "description": "Python (FastAPI). Asynchronous processing of monitoring data and transactions."
+      },
+      "dataIntegration": {
+        "title": "Data & Integration",
+        "description": "PostgreSQL for data storage. Integration with IQAir (air quality) and Agrobank (payments) APIs."
+      }
+    },
+    "aiUsage": {
+      "title": "AI Usage",
+      "healthAdvisor": {
+        "title": "AI Health Advisor",
+        "description": "Using LLM (OpenAI/Claude) to generate personalized health advice based on AQI data and user health profile."
+      },
+      "pollutionVision": {
+        "title": "Pollution Vision",
+        "description": "Computer Vision for analyzing user photo reports (smoke, leaf burning detection) and automatic complaint classification."
+      },
+      "smartNewsFeed": {
+        "title": "Smart News Feed",
+        "description": "NLP for parsing and summarizing environmental news and government directives."
+      }
+    }
+  },
+  "demo": {
+    "sectionLabel": "Demonstration",
+    "title": "Musaffo Demo Video",
+    "videoTitle": "Project Presentation",
+    "videoPlaceholder": "Click to play video",
+    "descriptionTitle": "About the demo video",
+    "description": "In this video, we show how Musaffo solves the problem of residents' helplessness in the face of smog. We demonstrate not just an app, but a user's journey from anxiety to action:\n\n1 - Monitoring without panic: How to understand in a second whether to open windows or walk with children, receiving simple advice from AI.\n2 - Useful purchases: How buying a mask or purifier for yourself turns into a contribution to the common cause - a percentage of each transaction automatically fills the transparent Eco-Fund.\n3 - Real impact: How ordinary residents vote for the distribution of collected funds - be it planting trees or installing filters in schools.",
+    "prototypeTitle": "Working Prototype",
+    "prototypeDescription": "Try the live Musaffo prototype right now! The application is deployed on Vercel and fully functional. You can test all key features: view real-time AQI for Tashkent, interact with the AI eco-consultant, explore the marketplace for protective products, and learn about active environmental initiatives.",
+    "prototypeButton": "Open Prototype",
+    "backButton": "Back to Home"
+  },
+  "aiChat": {
+    "title": "Musaffo AI",
+    "greeting": "Hello! I'm Musaffo eco-consultant. How can I help? 🌱",
+    "welcomeMessage": "Ask a question about ecology",
+    "inputPlaceholder": "Ask AI...",
+    "errorMessage": "Sorry, an error occurred. Please try again later."
+  },
+  "cities": {
+    "Tashkent": "Tashkent, Uzbekistan",
+    "Lahore": "Lahore, Pakistan",
+    "Dhaka": "Dhaka, Bangladesh",
+    "Delhi": "Delhi, India",
+    "Bishkek": "Bishkek, Kyrgyzstan"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "nav": {
+    "problem": "Muammo va Yechim",
+    "tech": "Texnologiyalar (AI)",
+    "team": "Jamoa",
+    "roadmap": "Yo'l xaritasi",
+    "stage": "AI500: 1-bosqich",
+    "demo": "Demo"
+  },
+  "problem": {
+    "sectionNumber": "1-bo'lim. Muammo",
+    "title": "Ko'rinmas qotil:",
+    "titleHighlight": "PM2.5",
+    "sphere": "Soha:",
+    "sphereValue": "Ekologiya va Sog'liqni saqlash.",
+    "description": "O'zbekiston aholisi havo ifloslanishidan aziyat chekmoqda, lekin ekologik falokat miqyosi oldida ojizlik his qilmoqda. Monitoring, sog'liqni muhofaza qilish va vaziyatni yaxshilash uchun haqiqiy moliyaviy harakatlarni birlashtiruvchi yagona vosita yo'q.",
+    "threat": {
+      "title": "Haqiqiy tahdid",
+      "description": "Toshkent muntazam ravishda dunyodagi eng ifloslangan shaharlar ro'yxatiga kiradi. Bu nafas yo'llari kasalliklarining o'sishiga olib keladi."
+    },
+    "inaction": {
+      "title": "Harakatsizlik",
+      "description": "Odamlar yordam berishni xohlashadi, lekin qanday qilishni bilmaydilar. Shaxsiy sa'y-harakatlar dengizda tomchi kabi tuyuladi va shaffof bo'lmagan yig'imlarga ishonch past."
+    },
+    "aqiLabel": "Muammoning dolzarbligi",
+    "aqiValue": "162 AQI",
+    "aqiStatus": "Sog'liq uchun zararli",
+    "aqiStatuses": {
+      "good": "Yaxshi",
+      "moderate": "O'rtacha",
+      "unhealthyForSensitive": "Sezgir guruhlar uchun zararli",
+      "unhealthy": "Sog'liq uchun zararli",
+      "veryUnhealthy": "Juda zararli",
+      "hazardous": "Xavfli"
+    }
+  },
+  "solution": {
+    "sectionNumber": "1-bo'lim. Yechim",
+    "title": "Ekotizim",
+    "titleHighlight": "Musaffo",
+    "description": "Tashvishni harakatga aylantiradigan yagona SuperApp. Biz haqiqiy ta'sir uchun Fintech va Ekologiyani birlashtiramiz.",
+    "fund": {
+      "title": "Shaffof Eko-Fond",
+      "description": "Haqiqiy tashabbuslar uchun kraudfanding (daraxt ekish, maktablar uchun filtrlar). Har bir so'mning to'liq shaffofligi uchun Agrobank bilan integratsiya."
+    },
+    "marketplace": {
+      "title": "Himoya Bozori",
+      "description": "Niqoblar, respiratorlar va tozalagichlarni bir marta bosish bilan xarid qilish. Har bir xariddan foiz (Tabiat uchun Keshbek) avtomatik ravishda Eko-Fondga o'tadi."
+    },
+    "monitoring": {
+      "title": "AI Monitoring",
+      "description": "Havo sifati ma'lumotlari (IQAir) va Computer Vision yordamida foydalanuvchi foto-hisobotlarini tahlil qilish asosida shaxsiylashtirilgan sog'liq maslahatlari."
+    },
+    "fundingSources": {
+      "title": "To'ldirish manbalari",
+      "titleHighlight": "Shaffof Eko-Fond",
+      "userDonations": {
+        "title": "Xayriya yordami",
+        "description": "Foydalanuvchilar ilova orqali ekologik tashabbuslarni to'g'ridan-to'g'ri qo'llab-quvvatlashlari mumkin"
+      },
+      "businessContributions": {
+        "title": "Biznesdan hissa",
+        "description": "Bozordagi sotuvlardan foiz va yirik kompaniyalardan xayriyalar"
+      },
+      "transparency": "Agrobank bilan blokcheyn integratsiyasi orqali shaffoflik • Har bir so'm hisobga olinadi"
+    }
+  },
+  "team": {
+    "sectionNumber": "2-bo'lim. Jamoa",
+    "title": "Ishtirokchilar",
+    "titleHighlight": "Musaffo",
+    "skills": "Texnologiyalar va ko'nikmalar:",
+    "registered": "✓ Barcha ishtirokchilar AI500 Botda ro'yxatdan o'tgan"
+  },
+  "whyUs": {
+    "sectionNumber": "3-bo'lim. Nega biz?",
+    "title": "Nega aynan bizning jamoamiz bu vazifani hal qiladi?",
+    "description": "Biz kuchli texnik tajriba (Senior Devs) va muammoni chuqur tushunishni birlashtiramiz. Biz shunchaki kod yozmaymiz — biz Toshkentda yashaymiz va bu havoni nafas olamiz.",
+    "experience": {
+      "title": "Tajriba",
+      "description": "Bank ilovalari va Highload tizimlarini ishlab chiqishda 3+ yil tajriba."
+    },
+    "speed": {
+      "title": "Tezlik",
+      "description": "Xakatonning 3 kunida ishlaydigan MVP va UI Kit yig'dik."
+    },
+    "vision": {
+      "title": "Istiqbol",
+      "description": "Loyihani GovTech integratsiyalari orqali butun O'zbekiston bo'ylab qanday kengaytirishni tushunamiz."
+    },
+    "tags": {
+      "fintech": "Fintech tajribasi",
+      "eco": "Eko-aktivizm",
+      "ai": "AI Native"
+    }
+  },
+  "footer": {
+    "hackathon": "AI500 Hackathon uchun maxsus ishlab chiqilgan",
+    "copyright": "Musaffo jamoasi. \"Har bir nafasga hissa.\""
+  },
+  "hero": {
+    "hackathon": "Agrobank & IT Community: AI500 Hackathon",
+    "title": "Musaffo",
+    "tagline": "Har bir nafasga hissa.",
+    "description": "Toshkentdagi havo ifloslanishi muammosining kompleks yechimi.",
+    "ctaButton": "Muammo va Yechim",
+    "categories": {
+      "ecology": "Ekologiya",
+      "health": "Sog'liqni saqlash"
+    }
+  },
+  "appDemo": {
+    "sectionTitle": "MVP Prototip",
+    "mainTitle": "Sizning cho'ntagingizda Eko-Himoyachi",
+    "description": "Bu jonli prototip. Biz har bir fuqaroning ekologiyaga ta'sir etishi mumkin bo'ladigan sodda va jalb qiluvchi interfeys yaratdik.",
+    "dashboard": {
+      "title": "Shaharning Pulsи (Dashboard)",
+      "description": "Haqiqiy vaqtda AQI va Eko-Fond shaffofligi vidzheti."
+    },
+    "marketplace": {
+      "title": "Hissa Bozori",
+      "description": "Har bir xarid avtomatik ravishda ekologik loyihalarga % yuboradi.",
+      "searchPlaceholder": "Eko-tovarlarni qidirish...",
+      "buyButton": "Sotib olish",
+      "fundButton": "Fondga",
+      "ecoLabel": "ECO"
+    },
+    "community": {
+      "title": "Jamoa Ovozi",
+      "description": "Fond vositalarini taqsimlash va ifloslanishga AI-shikoyatlar uchun ovoz berish.",
+      "reportButton": "Muammoni Bildir (AI)",
+      "allButton": "Hammas",
+      "votesLabel": "ovozlar",
+      "goalLabel": "Maqsad",
+      "voteButton": "Ovoz berish",
+      "activeInitiatives": "Faol tashabbuslar"
+    },
+    "locationAndAqi": {
+      "city": "Toshkent, Chilansar",
+      "level": "Zararli",
+      "warning": "Bugun niqob kiying"
+    },
+    "fundBalance": {
+      "title": "Eko-Fond Balansi",
+      "unit": "Mlrd UZS",
+      "goal": "Maqsad: 1000 Chinar",
+      "contributeButton": "Hissa qo'shish"
+    },
+    "navigation": {
+      "home": "Bosh sahifa",
+      "market": "Bozor",
+      "community": "Jamoa"
+    },
+    "categories": {
+      "planting": "Ekish",
+      "health": "Sog'liq"
+    }
+  },
+  "roadmap": {
+    "sectionLabel": "4-bo'lim. Yo'l xaritasi",
+    "mainTitle": "Rivojlanish Rejasi",
+    "currentStage": "Joriy bosqich:",
+    "stages": {
+      "prototype": {
+        "title": "Prototip (Prototype)",
+        "description": "Arxitektura, dizayn-sistema, demo-versiya va video-prezentatsiyani ishlab chiqish."
+      },
+      "conceptAnalysis": {
+        "title": "Kontseptsiya va Tahlil",
+        "description": "PM2.5 muammosini tahlil qilish, bozar tadqiqoti, jamoa tuzish."
+      },
+      "hackathonPrototype": {
+        "title": "Xakaton: Prototip",
+        "description": "Arxitektura, dizayn-sistema, demo-versiya va video-prezentatsiyani ishlab chiqish."
+      },
+      "dataIntegration": {
+        "title": "Ma'lumotlar Integratsiyasi",
+        "description": "Agrobank, IQAir API-larini ulash va AI-modelini joriy etish."
+      },
+      "pilotLaunch": {
+        "title": "Pilot Ishga Tushirish",
+        "description": "Toshkentda ishga tushirish, birinchi 1000 foydalanuvchini onboarding qilish."
+      }
+    }
+  },
+  "technicalImplementation": {
+    "sectionLabel": "5-bo'lim. Amalga Oshirish",
+    "mainTitle": "Biz yechimni qanday amalga oshiramiz",
+    "stackAndArchitecture": {
+      "title": "Texnologiyalar Steki va Arxitektura",
+      "frontend": {
+        "title": "Frontend (Klient)",
+        "description": "React + Tailwind CSS (PWA). Istalgan qurilmadan tez kirish uchun moslashtirilgan interfeys."
+      },
+      "backend": {
+        "title": "Backend (API)",
+        "description": "Python (FastAPI). Monitoring ma'lumotlari va tranzaksiyalarni asinxron qayta ishlash."
+      },
+      "dataIntegration": {
+        "title": "Ma'lumotlar va Integratsiya",
+        "description": "Ma'lumotlar saqlash uchun PostgreSQL. IQAir (havo) va Agrobank (to'lovlar) API-lari bilan integratsiya."
+      }
+    },
+    "aiUsage": {
+      "title": "AI Ishlatilishi",
+      "healthAdvisor": {
+        "title": "AI Sog'liq Maslahatchi",
+        "description": "AQI ma'lumotlari va foydalanuvchi sog'liq profiliga asoslanib shaxsiylashtirilgan maslahatlar yaratish uchun LLM (OpenAI/Claude) dan foydalanish."
+      },
+      "pollutionVision": {
+        "title": "Ifloslanish Ko'rish",
+        "description": "Foydalanuvchi fotosuratli shikoyatlarini tahlil qilish (tutun, bargli yonqilishni aniqlash) va arizalarni avtomatik klassifikatsiya qilish uchun Computer Vision."
+      },
+      "smartNewsFeed": {
+        "title": "Aqlli Yangiliklar Tasmasi",
+        "description": "Ekologik yangiliklar va farmonlarni tahlil qilish va qisqartirish uchun NLP."
+      }
+    }
+  },
+  "demo": {
+    "sectionLabel": "Namoyish",
+    "title": "Musaffo Demo Video",
+    "videoTitle": "Loyiha Taqdimoti",
+    "videoPlaceholder": "Videoni ijro qilish uchun bosing",
+    "descriptionTitle": "Demo video haqida",
+    "description": "Ushbu videoda biz Musaffo aholining smog oldidagi ojizligi muammosini qanday hal qilishini ko'rsatamiz. Biz shunchaki ilovani emas, balki foydalanuvchining xavotirdan harakatga o'tish yo'lini namoyish etamiz:\n\n1 - Vahimasiz monitoring: AI dan oddiy maslahat olib, hozir derazalarni ochish yoki bolalar bilan sayr qilish kerakligini bir soniyada tushunish.\n2 - Foydali xaridlar: O'zingiz uchun niqob yoki tozalagich sotib olish qanday qilib umumiy ishga hissaga aylanishi - har bir tranzaksiyadan foiz avtomatik ravishda shaffof Eko-Fondni to'ldiradi.\n3 - Haqiqiy ta'sir: Oddiy aholi yig'ilgan mablag'larni taqsimlash uchun qanday ovoz berishi - xoh u daraxt ekish bo'lsin, xoh maktablarga filtrlar o'rnatish.",
+    "prototypeTitle": "Ishlaydigan Prototip",
+    "prototypeDescription": "Musaffo jonli prototipini hoziroq sinab ko'ring! Ilova Vercel-da joylashtirilgan va to'liq funksional. Siz barcha asosiy imkoniyatlarni sinab ko'rishingiz mumkin: Toshkent uchun real-time AQI ni ko'rish, AI eko-konsultant bilan muloqot qilish, himoya mahsulotlari bozorini o'rganish va faol ekologik tashabbuslar bilan tanishish.",
+    "prototypeButton": "Prototipni Ochish",
+    "backButton": "Bosh sahifaga qaytish"
+  },
+  "aiChat": {
+    "title": "Musaffo AI",
+    "greeting": "Salom! Men Musaffo eko-konsultantiyam. Sizga qanday yordam berishi mumkin? 🌱",
+    "welcomeMessage": "Ekologiya haqida savol bering",
+    "inputPlaceholder": "AI-dan so'ring...",
+    "errorMessage": "Kechirasiz, xato yuz berdi. Iltimos, keyinroq urinib ko'ring."
+  },
+  "cities": {
+    "Tashkent": "Toshkent, O'zbekiston",
+    "Lahore": "Laxor, Pokiston",
+    "Dhaka": "Dakka, Bangladesh",
+    "Delhi": "Dehli, Hindiston",
+    "Bishkek": "Bishkek, Qirg'iziston"
+  }
+}

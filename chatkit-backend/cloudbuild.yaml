@@ -1,0 +1,21 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/$PROJECT_ID/musaffo-chatkit', '.']
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'gcr.io/$PROJECT_ID/musaffo-chatkit']
+  - name: 'gcr.io/cloud-builders/gcloud'
+    args:
+      - 'run'
+      - 'deploy'
+      - 'musaffo-chatkit'
+      - '--image'
+      - 'gcr.io/$PROJECT_ID/musaffo-chatkit'
+      - '--region'
+      - 'us-central1'
+      - '--platform'
+      - 'managed'
+      - '--allow-unauthenticated'
+      - '--set-env-vars'
+      - 'OPENAI_API_KEY=${_OPENAI_API_KEY},FRONTEND_URL=https://musaffo-landing.vercel.app'
+images:
+  - 'gcr.io/$PROJECT_ID/musaffo-chatkit'
